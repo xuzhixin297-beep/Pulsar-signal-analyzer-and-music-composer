@@ -1,0 +1,18 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Local app state and generated exports
+pulsar_app_memory.json
+Pulsar_Default_Package/
+Pulsar_Modular_Package_*/
+*_4s.wav
+
+# Operating system metadata
+.DS_Store
+__MACOSX/
+Thumbs.db
