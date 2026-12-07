@@ -1,0 +1,1238 @@
+{
+  "preservation": "Original file bytes and original filename extensions preserved. Equal bytes deduplicated within category and extension; all occurrences retained as provenance. Different extensions retained even when byte-identical. AppleDouble metadata excluded.",
+  "counts": {
+    "profiles": 48,
+    "images/analysis": 8,
+    "images/observations": 8,
+    "images/catalog": 81,
+    "source-fragments": 1
+  },
+  "original_visualizer": "Not recovered in bounded Desktop/workspace search. Pynote 01-04 are beginner notes; 05 is empty. Desktop gemini-code is a parser fragment, not a visualizer. No plotting dependencies can be established from recovered original code.",
+  "archive_audit": [
+    {
+      "archive": "Desktop/tune.zip",
+      "entries": 61,
+      "python_entries": [],
+      "profile_entries": 35
+    },
+    {
+      "archive": "Desktop/Generated Diagram.zip",
+      "entries": 9,
+      "python_entries": [],
+      "profile_entries": 0
+    },
+    {
+      "archive": "Desktop/Pulsar Audio.zip",
+      "entries": 9,
+      "python_entries": [],
+      "profile_entries": 0
+    },
+    {
+      "archive": "Desktop/GCs/M15J/M15J+(2).zip",
+      "entries": 11,
+      "python_entries": [],
+      "profile_entries": 0
+    }
+  ],
+  "resources": [
+    {
+      "path": "profiles/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.bestprof",
+      "bytes": 2753,
+      "sha256": "6f6f2b49664936981aeff64d4479dea0149622136deba11a62812314b6e56441",
+      "sources": [
+        "Desktop/import.test/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.bestprof",
+        "Desktop/tune.zip::tune/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.png",
+      "bytes": 240807,
+      "sha256": "423ff816de63815a5b7a9f0a2a1770cc87d0086d61fbf2208dc802fd2e1f84d4",
+      "sources": [
+        "Desktop/import.test/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.png"
+      ]
+    },
+    {
+      "path": "profiles/M2A.bestprof",
+      "bytes": 3330,
+      "sha256": "227d34382ba5afefa5ae612194c37d0b4381830f899046191bff4aa1e5e8a009",
+      "sources": [
+        "Desktop/import.test/M2A.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M2A.png",
+      "bytes": 181295,
+      "sha256": "020eb0656a850a3e917fa7a84c4a1f0e44a1216373d89bc2a792b9d206d0df57",
+      "sources": [
+        "Desktop/import.test/M2A.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2A.png"
+      ]
+    },
+    {
+      "path": "profiles/M2B.bestprof",
+      "bytes": 2150,
+      "sha256": "166938e67eabe9429a0f82e5ef16e0fa99a5b20ced1a89eec16686e39e6fbed0",
+      "sources": [
+        "Desktop/import.test/M2B.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M2B.png",
+      "bytes": 208677,
+      "sha256": "340288adefe76d9eb47139487a98c6ec70a6c0b64154f64deb5b7828063cce3b",
+      "sources": [
+        "Desktop/import.test/M2B.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2B.png"
+      ]
+    },
+    {
+      "path": "profiles/M2C.bestprof",
+      "bytes": 1524,
+      "sha256": "1bc2a875dff28d8af9d649ea7fc12be0a9e33edabe3b5b8309d684d323d38387",
+      "sources": [
+        "Desktop/import.test/M2C.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M2C.png",
+      "bytes": 146747,
+      "sha256": "6d19c64b2278f1161ad361782051f91830535099203ca6955a75a05177d6b956",
+      "sources": [
+        "Desktop/import.test/M2C.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2C.png"
+      ]
+    },
+    {
+      "path": "profiles/M2D.bestprof",
+      "bytes": 1745,
+      "sha256": "f04cf8974f0bc226608dcb54105a30a8d244c01a2ef92515178122a097cfcad3",
+      "sources": [
+        "Desktop/import.test/M2D.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M2D.png",
+      "bytes": 172546,
+      "sha256": "b82e8baf2d7d61bdf232336f4a780734d0d3aa5b4ebefa2479949fd971d935d7",
+      "sources": [
+        "Desktop/import.test/M2D.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2D.png"
+      ]
+    },
+    {
+      "path": "profiles/M2E.bestprof",
+      "bytes": 1650,
+      "sha256": "98bad45a2c73a8c4e30e270aefe08c9b44a0ab2ff2d1675933fc1f61dc43b6bf",
+      "sources": [
+        "Desktop/import.test/M2E.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M2E.png",
+      "bytes": 174271,
+      "sha256": "8b85959af6157cd0845f0ecaf6cd47e1fd8919ff225f6a5a475ba9289799fb9a",
+      "sources": [
+        "Desktop/import.test/M2E.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2E.png"
+      ]
+    },
+    {
+      "path": "profiles/M3_tracking_DM26.30_PSR_1342+2822A.pfd.bestprof",
+      "bytes": 2129,
+      "sha256": "f0a5f6580eb151e8b18212af4f248f89b39f5ad53aad6d7f748752789fafd367",
+      "sources": [
+        "Desktop/import.test/M3_tracking_DM26.30_PSR_1342+2822A.pfd.bestprof",
+        "Desktop/tune.zip::tune/M3_tracking_DM26.30_PSR_1342+2822A.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M3_tracking_DM26.30_PSR_1342+2822A.pfd.png",
+      "bytes": 192978,
+      "sha256": "086ccfb43924eeee50c07f700616549361ead60b0c8e3ab270120b0838ff343f",
+      "sources": [
+        "Desktop/import.test/M3_tracking_DM26.30_PSR_1342+2822A.pfd.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M3_tracking_DM26.30_PSR_1342+2822A.pfd.png"
+      ]
+    },
+    {
+      "path": "profiles/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.bestprof",
+      "bytes": 2156,
+      "sha256": "7e77cb57d28986292e6508b61ca27a252d862f8b60e93b552bf8ab9f3d54b5c1",
+      "sources": [
+        "Desktop/import.test/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.bestprof",
+        "Desktop/tune.zip::tune/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "images/observations/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.png",
+      "bytes": 307727,
+      "sha256": "cc577ba54032e03c2c4633d59656846a5af15c3ccdf6f47db25f9c1a69f51ef6",
+      "sources": [
+        "Desktop/import.test/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.png",
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.png"
+      ]
+    },
+    {
+      "path": "profiles/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.bestprof.txt",
+      "bytes": 2753,
+      "sha256": "6f6f2b49664936981aeff64d4479dea0149622136deba11a62812314b6e56441",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M2A.bestprof.txt",
+      "bytes": 3330,
+      "sha256": "227d34382ba5afefa5ae612194c37d0b4381830f899046191bff4aa1e5e8a009",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2A.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M2B.bestprof.txt",
+      "bytes": 2150,
+      "sha256": "166938e67eabe9429a0f82e5ef16e0fa99a5b20ced1a89eec16686e39e6fbed0",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2B.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M2C.bestprof.txt",
+      "bytes": 1524,
+      "sha256": "1bc2a875dff28d8af9d649ea7fc12be0a9e33edabe3b5b8309d684d323d38387",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2C.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M2D.bestprof.txt",
+      "bytes": 1745,
+      "sha256": "f04cf8974f0bc226608dcb54105a30a8d244c01a2ef92515178122a097cfcad3",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2D.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M2E.bestprof.txt",
+      "bytes": 1650,
+      "sha256": "98bad45a2c73a8c4e30e270aefe08c9b44a0ab2ff2d1675933fc1f61dc43b6bf",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M2E.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M3_tracking_DM26.30_PSR_1342+2822A.pfd.bestprof.txt",
+      "bytes": 2129,
+      "sha256": "f0a5f6580eb151e8b18212af4f248f89b39f5ad53aad6d7f748752789fafd367",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M3_tracking_DM26.30_PSR_1342+2822A.pfd.bestprof.txt"
+      ]
+    },
+    {
+      "path": "profiles/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.bestprof.txt",
+      "bytes": 2156,
+      "sha256": "7e77cb57d28986292e6508b61ca27a252d862f8b60e93b552bf8ab9f3d54b5c1",
+      "sources": [
+        "Desktop/CS + Astrophysics Pulsar Signal Music/test/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd.bestprof.txt"
+      ]
+    },
+    {
+      "path": "images/analysis/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd_analysis.png",
+      "bytes": 290537,
+      "sha256": "a21cdf6b219a6a4306e1ee49c414b6b2facddd89121aa97c381e832aa1115e16",
+      "sources": [
+        "workspace/Generated Diagram/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/Dec+1127_arcdrift+23.4-M10_0049_ACCEL_Cand_2.pfd_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M2A_analysis.png",
+      "bytes": 327950,
+      "sha256": "b22ffcf3fb7d94c0d857c672f1a9c69ed9f1c0e5c5ce28c7a3114d35216e5d82",
+      "sources": [
+        "workspace/Generated Diagram/M2A_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M2A_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M2B_analysis.png",
+      "bytes": 245327,
+      "sha256": "e501947c08f1ac839c70e865a5155264b9668911c553113ab2e23987cc2d5ce6",
+      "sources": [
+        "workspace/Generated Diagram/M2B_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M2B_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M2C_analysis.png",
+      "bytes": 954436,
+      "sha256": "5dcf87d5ea08e132142d6850073b27b34c16cbad30926b28642239c4cefa9b5f",
+      "sources": [
+        "workspace/Generated Diagram/M2C_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M2C_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M2D_analysis.png",
+      "bytes": 821659,
+      "sha256": "7a1539097d2405fa7c85defc8269d1ac8f6edd53c2eb05287203effec7b1e7f6",
+      "sources": [
+        "workspace/Generated Diagram/M2D_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M2D_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M2E_analysis.png",
+      "bytes": 977414,
+      "sha256": "ad9b1c5351bda1e90946e99adf413bc74a85099796f2d4fe355f899051213ac9",
+      "sources": [
+        "workspace/Generated Diagram/M2E_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M2E_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M3_tracking_DM26.30_PSR_1342+2822A.pfd_analysis.png",
+      "bytes": 1053728,
+      "sha256": "c8fdb494be3f1411dc96c907d0dfcdb6f7670e8538e9831c457da617fe02cc4d",
+      "sources": [
+        "workspace/Generated Diagram/M3_tracking_DM26.30_PSR_1342+2822A.pfd_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M3_tracking_DM26.30_PSR_1342+2822A.pfd_analysis.png"
+      ]
+    },
+    {
+      "path": "images/analysis/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd_analysis.png",
+      "bytes": 938757,
+      "sha256": "77930e905714486ee4311b1128703dbfebae59815761e6b885476528c58f3639",
+      "sources": [
+        "workspace/Generated Diagram/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd_analysis.png",
+        "Desktop/Generated Diagram.zip::Generated Diagram/M92_tracking_0001_PSR_1717+4308.20180821_1.pfd_analysis.png"
+      ]
+    },
+    {
+      "path": "images/catalog/-1_M13F_WL_20181208.png",
+      "bytes": 2094536,
+      "sha256": "a6bf80862309d166d170c7db5c731de7db23eddd876d49f7ede1a9537230676c",
+      "sources": [
+        "Desktop/GCs/-1_M13F_WL_20181208.png"
+      ]
+    },
+    {
+      "path": "images/catalog/-2_ZL_M5G_tracking_DM29.40_PSR_1518+0204G.pfd.png",
+      "bytes": 206228,
+      "sha256": "57e23caee9a19b35d14214aa82bd973d3462889870b670923b5dd89a1202ad5b",
+      "sources": [
+        "Desktop/GCs/-2_ZL_M5G_tracking_DM29.40_PSR_1518+0204G.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/-3_GLIMPSE-C01_tracking-M01_0001_0.20-0.99_19.78ms_Cand.pfd.png",
+      "bytes": 278542,
+      "sha256": "53ab9b3c51c6cbe207dd4758066feeaba0a1eccdc6a03037521962c1e2e86ebe",
+      "sources": [
+        "Desktop/GCs/-3_GLIMPSE-C01_tracking-M01_0001_0.20-0.99_19.78ms_Cand.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/101_M3A_tracking_DM26.30_PSR_1342+2822A.pfd.png",
+      "bytes": 192978,
+      "sha256": "086ccfb43924eeee50c07f700616549361ead60b0c8e3ab270120b0838ff343f",
+      "sources": [
+        "Desktop/GCs/101_M3A_tracking_DM26.30_PSR_1342+2822A.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/102_M71E_tracking_0001_PSR_1953+1846.pfd.png",
+      "bytes": 262794,
+      "sha256": "1e6b9b68350eda668e30906038bb72b1cb261b62c5a9b71b66812b16a64dcf7a",
+      "sources": [
+        "Desktop/GCs/102_M71E_tracking_0001_PSR_1953+1846.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/10_M53C_DMsearch.png",
+      "bytes": 413332,
+      "sha256": "cc104f02d1a689e3021038987cc32a3a09c190e5e4a32d44566f911fd940cccb",
+      "sources": [
+        "Desktop/GCs/10_M53C_DMsearch.png"
+      ]
+    },
+    {
+      "path": "images/catalog/11_M53D_detection.png",
+      "bytes": 271839,
+      "sha256": "831d86eb7b64be7342e87a6589bf96c661e2da26f11d8102f8d982d903c1b5e3",
+      "sources": [
+        "Desktop/GCs/11_M53D_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/12_M14B_detection.png",
+      "bytes": 307018,
+      "sha256": "88daf16fec3954bf9a3e2c533e2164ff781c66c28fc6abaeca717d849348058b",
+      "sources": [
+        "Desktop/GCs/12_M14B_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/13_M14C_detection.png",
+      "bytes": 314058,
+      "sha256": "e4eebed3d9f0676e2e288066a049f2300eef44c8ac9e5520ac8f03bb6001f214",
+      "sources": [
+        "Desktop/GCs/13_M14C_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/14_M14D_detection.png",
+      "bytes": 299395,
+      "sha256": "6e5c8f4ec4c28c3b80bb58ff6ecb8fe48af8a2970d4ba228d2e4a60867dca9c9",
+      "sources": [
+        "Desktop/GCs/14_M14D_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/15_M71_CandD_confirmed.png",
+      "bytes": 311742,
+      "sha256": "7328592fd2a2a5a7a3326e0d2ac14be70ad4bd66b2037b2cb9b1a30c52ba21dc",
+      "sources": [
+        "Desktop/GCs/15_M71_CandD_confirmed.png"
+      ]
+    },
+    {
+      "path": "images/catalog/16_NGC6517H_detection.png",
+      "bytes": 262834,
+      "sha256": "3baea82063689df57734ec98b582ae3d7a025f6ee7e1055700a60a249250850d",
+      "sources": [
+        "Desktop/GCs/16_NGC6517H_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/17_NGC6517I_detection.png",
+      "bytes": 269489,
+      "sha256": "73ae3731dcae88775b4e90859bea98bfafbe6538bb7e6fd5637c1db28241478a",
+      "sources": [
+        "Desktop/GCs/17_NGC6517I_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/18_M14E_detection.png",
+      "bytes": 263762,
+      "sha256": "1e5e2f7c4f5c03a277581df4de614816c2f0f8394788447d184469079b67e973",
+      "sources": [
+        "Desktop/GCs/18_M14E_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/19_M5F_detections_DMsearch.png",
+      "bytes": 296845,
+      "sha256": "0edd4ae1cc7825b5d14a392785c70e7d179a48e1d663cb101f3193cac9708b5b",
+      "sources": [
+        "Desktop/GCs/19_M5F_detections_DMsearch.png"
+      ]
+    },
+    {
+      "path": "images/catalog/1_1st_FAST_GC_M92_1-34_pzc_fft_DM35.45_3.160ms_s50.89_ACCEL_Cand_2.pfd.png",
+      "bytes": 166013,
+      "sha256": "a27e574ffcba84f5f99fba768baa37e6e46216c712e8a4955bd73e3966e9a28b",
+      "sources": [
+        "Desktop/GCs/1_1st_FAST_GC_M92_1-34_pzc_fft_DM35.45_3.160ms_s50.89_ACCEL_Cand_2.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/20_M3E_DMsearch.png",
+      "bytes": 319518,
+      "sha256": "3de7b8f4625204f7cc7f8801ea48da8b8c1d07925809abc0604204cc8ade9419",
+      "sources": [
+        "Desktop/GCs/20_M3E_DMsearch.png"
+      ]
+    },
+    {
+      "path": "images/catalog/21_M15I_detection.png",
+      "bytes": 283219,
+      "sha256": "dc5b8233acc6bbcb679013968642d3ecdda1768572f3dee226de776e8e6f057c",
+      "sources": [
+        "Desktop/GCs/21_M15I_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/22_M10A_detction.png",
+      "bytes": 305610,
+      "sha256": "9ae67db4ed22540b675c767fbc0733d5b312d2a3f7cb09f789de1e5925b50a35",
+      "sources": [
+        "Desktop/GCs/22_M10A_detction.png"
+      ]
+    },
+    {
+      "path": "images/catalog/23_M10B_realP0.png",
+      "bytes": 300177,
+      "sha256": "538a9c5c983a5a284227f457f42d8b784038a65e17a2ecf8ca9424914bee9667",
+      "sources": [
+        "Desktop/GCs/23_M10B_realP0.png"
+      ]
+    },
+    {
+      "path": "images/catalog/24_M2A_detection.png",
+      "bytes": 257332,
+      "sha256": "2eedcd086fd9e65bb5eedb44a46262d68162a1fc54d992b0c02e1a8d5cf0afe6",
+      "sources": [
+        "Desktop/GCs/24_M2A_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/25_M2B_detection.png",
+      "bytes": 260843,
+      "sha256": "adda0f05a9ed69fb0d04816fc03fe046e8367b889cb8c5f636df6a10d1fcf25f",
+      "sources": [
+        "Desktop/GCs/25_M2B_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/26_M2C_detection.png",
+      "bytes": 237866,
+      "sha256": "30701b3e356bff3facb68c01fcbe55a68be548b5a3b580a07a23c2557d568aac",
+      "sources": [
+        "Desktop/GCs/26_M2C_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/27_M2D_detection.png",
+      "bytes": 270864,
+      "sha256": "9e079e15d781b65bc1c7cbbddda8d2f7842323a1213939e9d9d758bc7564aab0",
+      "sources": [
+        "Desktop/GCs/27_M2D_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/28_M2E_detection.png",
+      "bytes": 2377532,
+      "sha256": "ffd3de061f3e1ee5bb54c42786ed638fc162c69311a1bf7f45c8a8bf38c42936",
+      "sources": [
+        "Desktop/GCs/28_M2E_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/29_M3F_DMsearch_detection.png",
+      "bytes": 254459,
+      "sha256": "c62ee806168b307f9d19eb4fb6773703206f6c5da6f88b8bd42f4d2b2f4c4de0",
+      "sources": [
+        "Desktop/GCs/29_M3F_DMsearch_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/2_M14_tracking-M01_0001_0.20-0.25_ACCEL_Cand_4.pfd.png",
+      "bytes": 885681,
+      "sha256": "fca5946025c31ea023cf77181df281dd62452c53aa324c1e66673fecdc78d191",
+      "sources": [
+        "Desktop/GCs/2_M14_tracking-M01_0001_0.20-0.25_ACCEL_Cand_4.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/30_M12A_detection.png",
+      "bytes": 271063,
+      "sha256": "17e2679307fa438377661d57a98bcbb584c70d8f9ddb07a8b602fb6ba987b2dc",
+      "sources": [
+        "Desktop/GCs/30_M12A_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/31_M12B_detection.png",
+      "bytes": 237360,
+      "sha256": "2560a68d4c8c9f77d69bb284735c471f35f848db987b7af60f6bcdf62eb907dd",
+      "sources": [
+        "Desktop/GCs/31_M12B_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/32_NGC6517J_fake.png",
+      "bytes": 201822,
+      "sha256": "dcd56ba40d72dd6368930138ed0c902518c8beb2e7251c43e68b074d8ff114f2",
+      "sources": [
+        "Desktop/GCs/32_NGC6517J_fake.png"
+      ]
+    },
+    {
+      "path": "images/catalog/33_NGC6517K.png",
+      "bytes": 293081,
+      "sha256": "68d6cd777bd08e6f6e97d7bde73b1cf319d6b1f48c64acfd303af7afd4321184",
+      "sources": [
+        "Desktop/GCs/33_NGC6517K.png"
+      ]
+    },
+    {
+      "path": "images/catalog/34_NGC6517L.png",
+      "bytes": 285340,
+      "sha256": "b19a426b7e7c359c5da2b7544d6e5bcbda8f4b1ca6afd24cb242dc1a47cd3aa5",
+      "sources": [
+        "Desktop/GCs/34_NGC6517L.png"
+      ]
+    },
+    {
+      "path": "images/catalog/35_M2F_detection_20220212.png",
+      "bytes": 258224,
+      "sha256": "002e1da28196bd54f804f6218e219ff3d04ab83c3f5e3629628b346025726c00",
+      "sources": [
+        "Desktop/GCs/35_M2F_detection_20220212.png"
+      ]
+    },
+    {
+      "path": "images/catalog/36_M53E_detection.png",
+      "bytes": 243139,
+      "sha256": "60574f0fab5e51db57a20ddcf72d54d3e5d2b9f12d3d2031498a6d1008305c94",
+      "sources": [
+        "Desktop/GCs/36_M53E_detection.png"
+      ]
+    },
+    {
+      "path": "images/catalog/37_NGC6517M_ydj.jpg",
+      "bytes": 276985,
+      "sha256": "63171e46df03de10630eb0a657cea2dea15e5e7ed7e4fbcd9e101496e3c69300",
+      "sources": [
+        "Desktop/GCs/37_NGC6517M_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/38_NGC6517N_ydj.jpg",
+      "bytes": 275750,
+      "sha256": "b0b9c087dca690843c618f9b759ad99020b74e9c65efce6ec2f91f03eabcaa9e",
+      "sources": [
+        "Desktop/GCs/38_NGC6517N_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/39_NGC6517O_ydj.jpg",
+      "bytes": 274683,
+      "sha256": "dc2486ff61874cf6bc2e74549d663f13c61a8657ed64af8bee737825fa1565bf",
+      "sources": [
+        "Desktop/GCs/39_NGC6517O_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/3_NGC6517_long_7.60ms_Cand.pfd.E.png",
+      "bytes": 300175,
+      "sha256": "b318dcac69dbbf177b8d0cc4b993460e7ea3b782a056ee73757f84cdafcfd710",
+      "sources": [
+        "Desktop/GCs/3_NGC6517_long_7.60ms_Cand.pfd.E.png"
+      ]
+    },
+    {
+      "path": "images/catalog/40_NGC6517P_ydj.jpg",
+      "bytes": 272302,
+      "sha256": "03e0b966fc8c52afb978ce3ecb9dba8cbfa5537dfeba2ad97ec5eca79896db63",
+      "sources": [
+        "Desktop/GCs/40_NGC6517P_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/41_NGC6517Q_ydj.jpg",
+      "bytes": 275958,
+      "sha256": "c7820f078223b706fc8aa6a759fbedf918a697c3cf2c65304a41e8a5bbd2a67e",
+      "sources": [
+        "Desktop/GCs/41_NGC6517Q_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/42_NGC6517R_ydj.jpg",
+      "bytes": 270551,
+      "sha256": "71b8347914d53550c84680b462b3955e364009077a4493a38822c007f54352ee",
+      "sources": [
+        "Desktop/GCs/42_NGC6517R_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/43_M15J_wyx.jpg",
+      "bytes": 227546,
+      "sha256": "1370bef40f841ad0ddd87b4bef4137dce3995f7f10a7f055ed34afd05e991dc4",
+      "sources": [
+        "Desktop/GCs/43_M15J_wyx.jpg",
+        "Desktop/GCs/M15J/1051366904.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/44_M15K_wyx.png",
+      "bytes": 165735,
+      "sha256": "1b2ff04668f5f8d0a18165e32c6bf410e364e16c5c04bae9e0543e41fdcb75fd",
+      "sources": [
+        "Desktop/GCs/44_M15K_wyx.png"
+      ]
+    },
+    {
+      "path": "images/catalog/45_M15L_wyx.png",
+      "bytes": 160279,
+      "sha256": "6e59ecd6231635d737036f41f56b85efc92496d3f0c65216a0dcd084384f425f",
+      "sources": [
+        "Desktop/GCs/45_M15L_wyx.png"
+      ]
+    },
+    {
+      "path": "images/catalog/47_M2G_lbd.jpg",
+      "bytes": 259618,
+      "sha256": "8ba4fb5641e521960cbeafaf2caddedc0e7cf3d0e5454338c7905b4d8fd53690",
+      "sources": [
+        "Desktop/GCs/47_M2G_lbd.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/48_M15M_wyx_fake.png",
+      "bytes": 294156,
+      "sha256": "68c99e5359cfdd2d7cca98ba1674de4f9c5edf601a5ed50949afa0608564a8ab",
+      "sources": [
+        "Desktop/GCs/48_M15M_wyx_fake.png"
+      ]
+    },
+    {
+      "path": "images/catalog/49_NGC6517S_ydj.jpg",
+      "bytes": 288979,
+      "sha256": "254055ee74cdef112194f5511ec14d074f953c35dbdad9d3c47d10525eb6962b",
+      "sources": [
+        "Desktop/GCs/49_NGC6517S_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/4_NGC6517_long_ACCEL_Cand_9.pfd.F.png",
+      "bytes": 296459,
+      "sha256": "cc5abc76a307b244b8ac055158b547f39db1866a46e7fe1af379232ef362f375",
+      "sources": [
+        "Desktop/GCs/4_NGC6517_long_ACCEL_Cand_9.pfd.F.png"
+      ]
+    },
+    {
+      "path": "images/catalog/50_M2H_lbd.jpg",
+      "bytes": 262624,
+      "sha256": "c61c1f3f13c03abafb6c8c6e9de8344580fda93b0704565918a8fad09b884b7f",
+      "sources": [
+        "Desktop/GCs/50_M2H_lbd.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/51_M92B_ydj.jpg",
+      "bytes": 594597,
+      "sha256": "6ab194e388e69dd7eef316b0807bae41c3058872de3307686e57a31846192348",
+      "sources": [
+        "Desktop/GCs/51_M92B_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/52_M2I_lbd.jpg",
+      "bytes": 271503,
+      "sha256": "68eda4c5512d59d3839b987ea8b87c67a737bd53c23403d24390775600728263",
+      "sources": [
+        "Desktop/GCs/52_M2I_lbd.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/53_M2J_lbd.png",
+      "bytes": 292684,
+      "sha256": "be3bf3676bd61638d92e6d74084b3b7f3a592970572ed5535a06fa7167fca890",
+      "sources": [
+        "Desktop/GCs/53_M2J_lbd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/54_M13G_ydj.jpg",
+      "bytes": 265038,
+      "sha256": "ccc3214da1088680c81a60f9a305ed79f63792fe4db45ced7392eeca3ef8d659",
+      "sources": [
+        "Desktop/GCs/54_M13G_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/55_M13H_ydj.jpg",
+      "bytes": 759123,
+      "sha256": "1007a03fbc3544c8c36e80c67c517ab416e250651b60d470bfa488f75068a162",
+      "sources": [
+        "Desktop/GCs/55_M13H_ydj.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/56_M13I_lyw.jpg",
+      "bytes": 678951,
+      "sha256": "5a57fa9123f5b1c1e2a6219d7dc17661468dd8b344ec51a97fe9ff63992cdc60",
+      "sources": [
+        "Desktop/GCs/56_M13I_lyw.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/57_NGC6517T_ydj_dyf.jpg",
+      "bytes": 270904,
+      "sha256": "c9ef5057b5ed4a955a767e18c5d765b38456bb39c5fbdd02b8eec4f454cfe916",
+      "sources": [
+        "Desktop/GCs/57_NGC6517T_ydj_dyf.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/58_NGC6517U_dyf.png",
+      "bytes": 270761,
+      "sha256": "151bfcba564ca6a6e561c3708c0e6bbb81a84e4a64175f60780d03d533f418ba",
+      "sources": [
+        "Desktop/GCs/58_NGC6517U_dyf.png"
+      ]
+    },
+    {
+      "path": "images/catalog/59_M15M_dyf.png",
+      "bytes": 433574,
+      "sha256": "3d4862fd9c6e467d9fe088221de9ac8e1a0c22c6e7858c65900a326d7047faae",
+      "sources": [
+        "Desktop/GCs/59_M15M_dyf.png"
+      ]
+    },
+    {
+      "path": "images/catalog/5_NGC6517_long_ACCEL_Cand_24.pfd.G.png",
+      "bytes": 312076,
+      "sha256": "2ae9077a52f00272e8a64dc65871b121340f06bb7f3ac349a28c4928fea59d4b",
+      "sources": [
+        "Desktop/GCs/5_NGC6517_long_ACCEL_Cand_24.pfd.G.png"
+      ]
+    },
+    {
+      "path": "images/catalog/60_M15N_dyf.png",
+      "bytes": 439406,
+      "sha256": "a82dd3af77f20706b7182acbe5e2cdb8adf729810cae3e89c2b1a243bdb86c0b",
+      "sources": [
+        "Desktop/GCs/60_M15N_dyf.png"
+      ]
+    },
+    {
+      "path": "images/catalog/61_NGC6517V_dyf.jpg",
+      "bytes": 273785,
+      "sha256": "ba1eff394a523bf6b165a3b806e379a8c122ec8fc2be58d5daf44e73fad6c6a1",
+      "sources": [
+        "Desktop/GCs/61_NGC6517V_dyf.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/62_M15O_dyf.jpg",
+      "bytes": 494913,
+      "sha256": "524c284d84bd27db472ca6e0d7fb240f4786e8b9891fc9b56fddf3a776c27cf5",
+      "sources": [
+        "Desktop/GCs/62_M15O_dyf.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/6_NGC6712_short_pzc_fft_DM155.20_2.149ms_s80.73_ACCEL_Cand_3.pfd.png",
+      "bytes": 210208,
+      "sha256": "f1455b5c544d91cf62fb4410fb269af1f13d6f5c838ef8d9fe40a2e8954e17e1",
+      "sources": [
+        "Desktop/GCs/6_NGC6712_short_pzc_fft_DM155.20_2.149ms_s80.73_ACCEL_Cand_3.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/7_M71B_20191212.png",
+      "bytes": 339323,
+      "sha256": "70b305b0722d44ac0b67137aad07f2a8bf83e4026288769eef2ae9dfc15af9ff",
+      "sources": [
+        "Desktop/GCs/7_M71B_20191212.png"
+      ]
+    },
+    {
+      "path": "images/catalog/8_M71C_20191212.png",
+      "bytes": 352309,
+      "sha256": "8b400afd9e64b7d6ef6fce320b0db8e37473320f67acaab9c9fb6256878b87e6",
+      "sources": [
+        "Desktop/GCs/8_M71C_20191212.png"
+      ]
+    },
+    {
+      "path": "images/catalog/9_M53B_DMsearch.png",
+      "bytes": 329527,
+      "sha256": "d18a36111279f041ec17ae0197daca57ee60af6751700ff5af07d4238d537e04",
+      "sources": [
+        "Desktop/GCs/9_M53B_DMsearch.png"
+      ]
+    },
+    {
+      "path": "images/catalog/_1st_47T017_0051.dat_ACCEL_Cand_89.pfd.png",
+      "bytes": 485106,
+      "sha256": "a2725bd8d556c46fe602b4854dc7b87d4bd89698f3d416fb04581b031685172d",
+      "sources": [
+        "Desktop/GCs/_1st_47T017_0051.dat_ACCEL_Cand_89.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/_2nd_47T158_0041.dat_3.70ms_Cand.pfd.png",
+      "bytes": 468642,
+      "sha256": "c4cfe1be6cd4a393860f6c431e4c24d872b143a49a4d116d1ee32657fbbf8b4f",
+      "sources": [
+        "Desktop/GCs/_2nd_47T158_0041.dat_3.70ms_Cand.pfd.png"
+      ]
+    },
+    {
+      "path": "images/catalog/1387184642.jpg",
+      "bytes": 320813,
+      "sha256": "a205af116be7a5136d3ab36856199bcd938a58453f0b27b9f84240325d14db2a",
+      "sources": [
+        "Desktop/GCs/M15J/1387184642.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/219548394.jpg",
+      "bytes": 106353,
+      "sha256": "35c815917dbd23c054240c3d9810d74fc0778580a2052002b68eca3dad54b659",
+      "sources": [
+        "Desktop/GCs/M15J/219548394.jpg"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20191109-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 534526,
+      "sha256": "93d5caeca401c370f033ee471e7d78d896d81de6b78361a2f01ea769d6a9246a",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20191109-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20191109-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20191214-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 533764,
+      "sha256": "f63a0a2585da2f8916ed29a14fefa55747f18a0416009ad535f2d32f306b0e49",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20191214-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20191214-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20200902-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 534019,
+      "sha256": "4ce18302b5273fcc08e7a3dfbdf6909a32774bf844ff50799c57ed08790ad835",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20200902-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20200902-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20200922-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 533030,
+      "sha256": "f6e0af7b9e8b34e36b159e42719e65f3fc5561e4cacc518dc853ffb083f4a8e2",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20200922-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20200922-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20200925-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 534409,
+      "sha256": "8107775cf367b51f2675e205abafdd3a18f040782dee87652139ecedadc963d0",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20200925-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20200925-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20201221-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 534332,
+      "sha256": "664d47a84e4b0b3cf4b11e7ea16f90fb07ea660e72f3ea01f6b1aea8c110a4eb",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20201221-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20201221-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20221119-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 537132,
+      "sha256": "5836da04fb371a98cbd16a29d80da3b474716081a994bf11664fa6946274b8f7",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20221119-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20221119-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20221220-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 537266,
+      "sha256": "15c66621ca09ac9bebd2b092a99f912321c6a605f7ae1952f2d568767716e5cc",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20221220-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20221220-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20230120-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 538805,
+      "sha256": "8eb16f7f018b980a95e851708181e09395385d713cfec7f3ffc7493fc26e17f2",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20230120-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20230120-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/m15_20230220-J-1_PSR_2129-1210J.pfd.ps",
+      "bytes": 534537,
+      "sha256": "f6782777a5a85422aaa4daaf776ab88fdb01649d996569519759dc3f1bbf3886",
+      "sources": [
+        "Desktop/GCs/M15J/m15_20230220-J-1_PSR_2129-1210J.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/m15_20230220-J-1_PSR_2129-1210J.pfd.ps"
+      ]
+    },
+    {
+      "path": "images/catalog/NGC7078_tracking-M01_0001_11.84ms_Cand.pfd.ps",
+      "bytes": 755321,
+      "sha256": "8e524f9b46c56c93b2871c5d8c7c6d8e4a2dd15db9bd65d58c10ae91c3f07e86",
+      "sources": [
+        "Desktop/GCs/M15J/NGC7078_tracking-M01_0001_11.84ms_Cand.pfd.ps",
+        "Desktop/GCs/M15J/M15J+(2).zip::M15J/NGC7078_tracking-M01_0001_11.84ms_Cand.pfd.ps"
+      ]
+    },
+    {
+      "path": "profiles/C59.bestprof",
+      "bytes": 2193,
+      "sha256": "2f56cfd540506484d92e4556873444e9feeb4b06eab4c12b1204772e28de6086",
+      "sources": [
+        "Desktop/tune.zip::tune/C59.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/gpps004_Cand.pfd.bestprof",
+      "bytes": 2211,
+      "sha256": "cb08161f7c2d8f66dfdeec9be9ab8b4746cea925d7d76b6a580fb8a031acf6c0",
+      "sources": [
+        "Desktop/tune.zip::tune/gpps004_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/puppi_58752_19C4_0004_0001_6.42ms_Cand.pfd.bestprof",
+      "bytes": 2271,
+      "sha256": "b3cf3fa7c9c457a204ebb5c2a17de3dcbb944c931cd7677c11c26137574b39ad",
+      "sources": [
+        "Desktop/tune.zip::tune/puppi_58752_19C4_0004_0001_6.42ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/J1627+3219_20210225_PSR_1627+3219.pfd.bestprof",
+      "bytes": 3385,
+      "sha256": "b85e4a87254a926473287762aab5c96627ce272dbfec4d5d6d9e7db9a62a8314",
+      "sources": [
+        "Desktop/tune.zip::tune/J1627+3219_20210225_PSR_1627+3219.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/NGC6517E_DM182.90_ACCEL_Cand_69.pfd.bestprof",
+      "bytes": 2128,
+      "sha256": "9ff9720d27860de42f9e09bd2944d242e03b32f2ca10cbd963ec47d3d7a5868e",
+      "sources": [
+        "Desktop/tune.zip::tune/NGC6517E_DM182.90_ACCEL_Cand_69.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C38.bestprof",
+      "bytes": 2190,
+      "sha256": "466ee2677c8d2e589bf949d7b13b73bb4923df5261ed9140e6de25e8577c0998",
+      "sources": [
+        "Desktop/tune.zip::tune/C38.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C32.bestprof",
+      "bytes": 2189,
+      "sha256": "7052fc29d39c42c0a78d1587d2d254e0300f12d83578cbbaa8dadb4547389b0d",
+      "sources": [
+        "Desktop/tune.zip::tune/C32.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/gpps003_Cand.pfd.bestprof",
+      "bytes": 2219,
+      "sha256": "62e991deb7f366dfe643a5e5a529bc9bf9514f2bb081d4e4d358a02d8909625d",
+      "sources": [
+        "Desktop/tune.zip::tune/gpps003_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C42.bestprof",
+      "bytes": 2191,
+      "sha256": "448585e9e9618ebb0fabae5755bd05b59103cbd96ad3192b41d906e7066754f6",
+      "sources": [
+        "Desktop/tune.zip::tune/C42.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C29.bestprof",
+      "bytes": 2187,
+      "sha256": "6f67662148ee50b6c7ff6240068f32928553c5337a74d8d6235384c47cd84225",
+      "sources": [
+        "Desktop/tune.zip::tune/C29.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C28.bestprof",
+      "bytes": 2186,
+      "sha256": "8b257b8d96d44a02edd044ffc612542f7d0e35a68767c830ccc3e045469531aa",
+      "sources": [
+        "Desktop/tune.zip::tune/C28.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C60.bestprof",
+      "bytes": 2190,
+      "sha256": "f655af2bb004f94a30b0aa5402d3f4771828558d515cb862edead9c46036ef3c",
+      "sources": [
+        "Desktop/tune.zip::tune/C60.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/gpps002_Cand.pfd.bestprof",
+      "bytes": 2220,
+      "sha256": "c7f85c5dcf0f8089ced619dacccee78fc2fcbcfd2ead40b0bffe72597da5a602",
+      "sources": [
+        "Desktop/tune.zip::tune/gpps002_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/drb1_20241207_PSR_0359+5414.pfd.bestprof",
+      "bytes": 2170,
+      "sha256": "d86a84ed40d83aeccbfde4c567add1c4e4937f8a7dfb284e2753feea4a984a29",
+      "sources": [
+        "Desktop/tune.zip::tune/drb1_20241207_PSR_0359+5414.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/20190625_NGC6517_F_bary_again_ACCEL_Cand_19.pfd.bestprof",
+      "bytes": 2133,
+      "sha256": "7baf2354344971b6f0ef8b6ead7ae2fb6dcce32afd9c1ba7d80f37aa1dcc426e",
+      "sources": [
+        "Desktop/tune.zip::tune/20190625_NGC6517_F_bary_again_ACCEL_Cand_19.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/puppi_58780_19C64_0372_0001.fits_4.33ms_Cand.pfd.bestprof",
+      "bytes": 2275,
+      "sha256": "68c7ad5c67ca19da2cb4947fa00b9c64b58f57e6040af9542e25b30649b34678",
+      "sources": [
+        "Desktop/tune.zip::tune/puppi_58780_19C64_0372_0001.fits_4.33ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/M10_swiftcalibration-M01_0001_PSR_1657-0406B.pfd.bestprof",
+      "bytes": 2174,
+      "sha256": "c36c5e20962136c74a8d3ccb27af8f2402dfebef2a02a569aa60c6d402cb203f",
+      "sources": [
+        "Desktop/tune.zip::tune/M10_swiftcalibration-M01_0001_PSR_1657-0406B.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/_0011.dat_3.70ms_Cand.pfd.bestprof",
+      "bytes": 1906,
+      "sha256": "a778fd8c4b080bb3ffda6ea2d690b49f04330ec7e931145e8be4b98c0259cf0e",
+      "sources": [
+        "Desktop/tune.zip::tune/_0011.dat_3.70ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/J1810-0615_20190725Timing.fits_4.15ms_Cand.pfd.bestprof",
+      "bytes": 2266,
+      "sha256": "3a6fdf3e69c199fbad81b4f7481a66483a6a2147c7777daa42a62adde63145fc",
+      "sources": [
+        "Desktop/tune.zip::tune/J1810-0615_20190725Timing.fits_4.15ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/NGC_6791_1_onoff-M08_0001_0.00-0.50_1918.09ms_Cand.pfd.bestprof",
+      "bytes": 2169,
+      "sha256": "c30e31193d825a83446824b80975490eb9ed3593f03f28216a9cca1ed47c9f70",
+      "sources": [
+        "Desktop/tune.zip::tune/NGC_6791_1_onoff-M08_0001_0.00-0.50_1918.09ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/_0011.dat_1.85ms_Cand.pfd.bestprof",
+      "bytes": 1474,
+      "sha256": "876d85d8541ec833c16e05216c01fcfdf022eb582e31166a172eca2e3377057c",
+      "sources": [
+        "Desktop/tune.zip::tune/_0011.dat_1.85ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C57.bestprof",
+      "bytes": 2190,
+      "sha256": "07ffd91cdabf8587c3ff25d7861aa7eaa05bcb02995ae2a031d3ff9c6a3daade",
+      "sources": [
+        "Desktop/tune.zip::tune/C57.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/puppi_58780_19C63_0374_0001_10.60ms_Cand.pfd.bestprof",
+      "bytes": 2265,
+      "sha256": "0ab5b423c1703c5abb92685f7147d374831e625099ce531ef5ae211ffba4f85f",
+      "sources": [
+        "Desktop/tune.zip::tune/puppi_58780_19C63_0374_0001_10.60ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/puppi_58753_19C17_0005_0001.fits_6.82ms_Cand.pfd.bestprof",
+      "bytes": 2142,
+      "sha256": "76c424e747032538648e5e4f9dfb3bce14c954611caf8b59dde63419a335d144",
+      "sources": [
+        "Desktop/tune.zip::tune/puppi_58753_19C17_0005_0001.fits_6.82ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/GC01D_PSR_1848-0129D.pfd.bestprof",
+      "bytes": 2172,
+      "sha256": "008be2e1e9ddfc3bedfb2517063cc2e6b583611b284c4789d9ba4dc2b3f53195",
+      "sources": [
+        "Desktop/tune.zip::tune/GC01D_PSR_1848-0129D.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/J0237+5238_tracking-M01_0001_PSR_0237+5238.pfd.bestprof",
+      "bytes": 2175,
+      "sha256": "94821b6b0e18405d0275b53097dc6d7ba61c6491a3dbe271a6318c60ec6e17e4",
+      "sources": [
+        "Desktop/tune.zip::tune/J0237+5238_tracking-M01_0001_PSR_0237+5238.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/20190725_NGC6517_G_bary_again.dat_51.59ms_Cand.pfd.bestprof",
+      "bytes": 2138,
+      "sha256": "df368757d372398e81c47b0b6c5fd4419051eee2a832aa85a8f7b66eaf7996c5",
+      "sources": [
+        "Desktop/tune.zip::tune/20190725_NGC6517_G_bary_again.dat_51.59ms_Cand.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C36.bestprof",
+      "bytes": 2194,
+      "sha256": "4d72904aecad0625d78d5b23ac69320ff07d056bc42f3e31c12d17985f6ff926",
+      "sources": [
+        "Desktop/tune.zip::tune/C36.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C40.bestprof",
+      "bytes": 2189,
+      "sha256": "b4a64d8dc9c7502e7bf9f735a92491e26dc6d0ff27c8227f32120cc7d132a39e",
+      "sources": [
+        "Desktop/tune.zip::tune/C40.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/C41.bestprof",
+      "bytes": 2190,
+      "sha256": "2a4ca4b57a225d60e919ead918a9adc73319026acef3124427fd646aee90434f",
+      "sources": [
+        "Desktop/tune.zip::tune/C41.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/tmp_PSR_0534+5945.pfd.bestprof",
+      "bytes": 3322,
+      "sha256": "19ca091a4e94322bf972bc22158fbe7656b3462e46e45fe31c7ed93bc1e41a06",
+      "sources": [
+        "Desktop/tune.zip::tune/tmp_PSR_0534+5945.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "profiles/GC01_A_20210307_PSR_1848-0129A.pfd.bestprof",
+      "bytes": 2174,
+      "sha256": "162f56d311f68109d2ad5ff53ba3841e8c8d0934329578be6ec095ff88b43066",
+      "sources": [
+        "Desktop/tune.zip::tune/GC01_A_20210307_PSR_1848-0129A.pfd.bestprof"
+      ]
+    },
+    {
+      "path": "source-fragments/gemini-code-1788260289651.py",
+      "bytes": 1154,
+      "sha256": "6746805336af7aa8ad503bfd63c1ec330b6ea4487e0859ac01abdfa03927fa22",
+      "sources": [
+        "Desktop/gemini-code-1788260289651.py"
+      ]
+    }
+  ]
+}

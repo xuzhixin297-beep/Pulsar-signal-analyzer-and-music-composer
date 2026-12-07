@@ -1,0 +1,4 @@
+# Preserve original scientific artifacts byte-for-byte across platforms.
+docs/resources/profiles/** -text
+docs/resources/images/** -text
+docs/resources/source-fragments/** -text
