@@ -1,0 +1,6 @@
+{
+  "audio_lab/__init__.py": "01f2da2280d4a1ef74ef2ee85e6da8497711170d88c64d57936ab1ee6569a556",
+  "audio_lab/converter.py": "aeac3066ad756abb0115a75c20f1ae8ec5b099ac04d8a6a6e114ee19dd2e10a5",
+  "audio_lab/composer.py": "508074834306142928b58fd5c88243afcdbcc80a190cce783e617b2be559b81e",
+  "visualize_pulsar.py": "51c163ab9d0ce7c077f8a0b2ad32836a566c3e21ab67a4ed1c3937f0addb402d"
+}

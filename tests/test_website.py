@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class WebsiteTests(unittest.TestCase):
     def test_local_links_exist(self):
-        pages = list((ROOT / 'docs').glob('*.html'))
+        pages = list((ROOT / 'docs').rglob('*.html'))
         self.assertGreaterEqual(len(pages), 2)
         for page in pages:
             refs = []
@@ -26,7 +26,10 @@ class WebsiteTests(unittest.TestCase):
                 if parsed.scheme or parsed.netloc or not parsed.path:
                     continue
                 with self.subTest(page=page.name, link=ref):
-                    self.assertTrue((page.parent / unquote(parsed.path)).is_file())
+                    target = page.parent / unquote(parsed.path)
+                    if target.is_dir():
+                        target = target / 'index.html'
+                    self.assertTrue(target.is_file())
 
     def test_resource_manifest_integrity(self):
         root = ROOT / 'docs' / 'resources'
